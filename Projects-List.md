@@ -1,12 +1,12 @@
 The following "National Day of Legal Hacking" cross-city collaborative projects are anchored by a team at a physical host venue and include opportunities for individuals and teams operating from other locations to collaborate such as by working on smaller parts of the project or coordinating or sharing work on related but independent peer-level projects. 
 
-# Projects Anchored in NY, NY
+# Project(s) in NY, NY
 
 ## New York Attorney General's Office Public Data Science Initiative
 * Description coming soon...
 * Team: Lacey, [Curt?], [Jonathan?]
 
-# Projects Anchored in Cambridge, Mass
+# Project(s) in Cambridge, Mass
 
 ## FirstToDisclose 
 * Project Description coming soon...
@@ -16,7 +16,7 @@ The following "National Day of Legal Hacking" cross-city collaborative projects 
 * Project Description coming soon...
 * Team: Noah, Chris, Jason, Dazza, [and?]
 
-# Projects Anchored in Kansas City, Missouri
+# Project(s) in Kansas City, Missouri
 
 ## Muni-ID
 * Project Description: Understand OpenID Connect. Help demonstrate the data it stores and shares, how to interacts with web applications to further advance business, law and civic use around this technology. This is similar to logging into OReilly Books with your Google account, with more functionality.
